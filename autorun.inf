@@ -1,0 +1,12 @@
+﻿[AutoRun]
+label=Lemon NEX
+open=powershell.exe -NoProfile -ExecutionPolicy Bypass -File install.ps1
+action=Install Lemon NEX
+icon=shell32.dll,15
+shell=install
+shell\install=&Install Lemon NEX
+shell\install\command=powershell.exe -NoProfile -ExecutionPolicy Bypass -File install.ps1
+shell\uninstall=&Uninstall Lemon NEX
+shell\uninstall\command=powershell.exe -NoProfile -ExecutionPolicy Bypass -File uninstall.ps1
+shell\readme=Open &README.txt
+shell\readme\command=notepad.exe README.txt
