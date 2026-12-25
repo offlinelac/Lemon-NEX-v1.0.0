@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LemonNEX version="1.0">
+  <SupportedSystems>
+    <OS name="Windows 11" build="22631" />
+    <OS name="Windows 10" build="19045" />
+    <OS name="Windows 8.1" build="9600" />
+    <OS name="Windows 8" build="9200" />
+    <OS name="Windows 7" build="7601" />
+    <OS name="Windows Vista" build="6002" />
+    <OS name="Windows XP" build="2600" />
+  </SupportedSystems>
+  <Architectures>
+    <Arch name="Windows 64-Bit" />
+    <Arch name="Windows 32-Bit" />
+    <Arch name="Windows ARM" />
+  </Architectures>
+</LemonNEX>
