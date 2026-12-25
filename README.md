@@ -8,8 +8,11 @@
 
        Windows Compatibility & Version Reporting Extension
 ```
-
 <div align="center">
+
+## Lemon NEX
+
+<img src="https://github.com/offlinelac/Lemon-NEX-v1.0.0/blob/main/logo.png?raw=true" width="100" alt="Lemon NEX Logo">
 
 ![Version](https://img.shields.io/badge/Version-1.0.0-brightgreen?style=for-the-badge)
 ![Platform](https://img.shields.io/badge/Platform-Windows%20XP%20--%20Windows%2011-0078D6?style=for-the-badge&logo=windows)
