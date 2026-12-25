@@ -1,0 +1,12 @@
+[Version]
+Signature="$Windows NT$"
+Class=System
+Provider=%ProviderName%
+DriverVer=01/01/2026,1.0.0.0
+
+[DefaultInstall]
+CopyFiles=LemonNEX.Files
+
+[Strings]
+ProviderName="Lemon NEX Compatibility Project"
+TargetOS="Win7"

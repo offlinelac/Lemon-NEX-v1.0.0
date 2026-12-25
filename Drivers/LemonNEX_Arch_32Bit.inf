@@ -1,0 +1,7 @@
+[Version]
+Signature="$Windows NT$"
+Provider="Lemon NEX"
+
+[LemonNEX.Arch.32Bit]
+Architecture=32Bit
+Status=Active
