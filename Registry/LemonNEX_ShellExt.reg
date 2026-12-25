@@ -1,0 +1,7 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CLASSES_ROOT\exefile\shellex\PropertySheetHandlers\LemonNEX]
+@="{7B4E2A91-5C3D-4F8A-9E12-6A4B8C9D0E1F}"
+
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows\CurrentVersion\Shell Extensions\Approved]
+"{7B4E2A91-5C3D-4F8A-9E12-6A4B8C9D0E1F}"="Lemon NEX Property Sheet Extension"

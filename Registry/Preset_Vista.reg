@@ -1,0 +1,6 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_CURRENT_USER\Software\LemonNEX\Presets\Vista]
+"TargetOS"="Vista"
+"Enabled"=dword:00000001
+"ReportVersion"=dword:00000001
